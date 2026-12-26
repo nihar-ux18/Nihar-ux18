@@ -17,6 +17,11 @@ repos where i have contributed
 * **[veyrith](https://github.com/nihar-ux18/veyrith)**: Explainable AI-powered financial fraud detection and risk intelligence platform.
 * **[ParkEasy](https://github.com/nihar-ux18/ParkEasy)**: find and book a parking slot without circling the block. MERN app with live slot availability and JWT auth.
 
+### experience
+
+* **STEMSAGE**: [Full-stack Developer] ([September 2026] – [Present])
+  * worked on the company [website](https://stemsagewebsite.vercel.app/), which covers their robotics and STEM labs, kits, curriculums and teacher training for schools and colleges. [repo](https://github.com/tejascstemsage/Stemsage_Website)
+
 ### open source
 
 trying to spend a little more time here every week.
