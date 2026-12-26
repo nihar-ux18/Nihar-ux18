@@ -21,6 +21,7 @@ repos where i have contributed
 
 trying to spend a little more time here every week.
 
+📌 [Open Source Logs](https://github.com/nihar-ux18/open-source-log)
 
 ### tech i usually mess around with
 
