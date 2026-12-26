@@ -4,7 +4,7 @@ full stack developer and open source contributor, studying AI & ML at R.C. Patel
 
 these days i mostly build with Next.js, and poke around other people's codebases until i understand them well enough to change something.
 
-started with web dev, ML and an unhealthy amount of DSA. then discovered open source through a friend and yeah, there's no going back now.
+started with web dev, ML, then a friend introduce with Open Source Contributions and yeah, there's no going back now.
 
 repos where i have contributed
 
