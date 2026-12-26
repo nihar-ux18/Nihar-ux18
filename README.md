@@ -20,7 +20,7 @@ repos where i have contributed
 ### experience
 
 * **STEMSAGE**: Full-stack Developer (September 2026 – Present)
-  * worked on the company [website](https://stemsagewebsite.vercel.app/), which covers their robotics and STEM labs, kits, curriculums and teacher training for schools and colleges. [repo](https://github.com/tejascstemsage/Stemsage_Website)
+  * working on the company [website](https://stemsagewebsite.vercel.app/), which covers their robotics and STEM labs, kits, curriculums and teacher training for schools and colleges. [repo](https://github.com/tejascstemsage/Stemsage_Website)
 
 ### open source
 
