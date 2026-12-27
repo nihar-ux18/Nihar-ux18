@@ -6,12 +6,6 @@ these days i mostly build with Next.js, and poke around other people's codebases
 
 started with web dev, ML, then a friend introduce with Open Source Contributions and yeah, there's no going back now.
 
-repos where i have contributed
-
-* PASO
-* whitenoise
-* ja.react.dev
-
 ### stuff i've built
 
 * **[veyrith](https://github.com/nihar-ux18/veyrith)**: Explainable AI-powered financial fraud detection and risk intelligence platform.
